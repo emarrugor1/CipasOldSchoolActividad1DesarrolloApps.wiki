@@ -55,3 +55,5 @@ Por último, presionar el botón verde **_Create pull request_**
 
 
 ### 8. Aprobar o desaprobar pull request por los miembros del equipo de desarrollo.
+
+Se aprueba o desaprueba el pull request por parte de los miembros del equipo
