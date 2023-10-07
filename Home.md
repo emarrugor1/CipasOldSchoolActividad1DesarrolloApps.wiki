@@ -17,7 +17,9 @@
 Si se producen cambios en la rama development, actualizar primero la rama development y luego crear la rama feature.
 
 `git checkout development`
+
 `git pull`
+
 `git checkout -b feature/nombre_de_la_funcionalidad`
 
 ### 4. Trabajar la funcionalidad deseada.
@@ -26,7 +28,8 @@ En este punto, se desarrolla la funcionalidad deseada.
 
 ### 5. añadir los archivos cambiados al staging area y hacer commit.
 
-`git add .` o `git add _nombre_del_archivo_`
+`git add .` or `git add _nombre_del_archivo_`
+
 `git commit -m "mensaje descriptivo del commit"`
 
 ### 6. Subir los cambios al repositorio remoto.
