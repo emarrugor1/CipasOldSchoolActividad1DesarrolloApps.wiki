@@ -4,23 +4,23 @@
 
 ### 1. Clonar el proyecto.
 
-`git clone https://github.com/emarrugor1/CipasOldSchoolActividad1DesarrolloApps.git`
+* `git clone https://github.com/emarrugor1/CipasOldSchoolActividad1DesarrolloApps.git`
 
 ### 2. Cambiar rama master a la rama de development.
 
-`git checkout development`
+* `git checkout development`
 
 ### 3. Crear una rama feature a partir de la rama de development.
 
-`git checkout -b feature/nombre_de_la_funcionalidad`
+* `git checkout -b feature/nombre_de_la_funcionalidad`
 
 Si se producen cambios en la rama development, actualizar primero la rama development y luego crear la rama feature.
 
-`git checkout development`
+1.  `git checkout development`
 
-`git pull`
+2. `git pull`
 
-`git checkout -b feature/nombre_de_la_funcionalidad`
+3. `git checkout -b feature/nombre_de_la_funcionalidad`
 
 ### 4. Trabajar la funcionalidad deseada.
 
@@ -28,17 +28,17 @@ En este punto, se desarrolla la funcionalidad deseada.
 
 ### 5. añadir los archivos cambiados al staging area y hacer commit.
 
-`git add .` or `git add _nombre_del_archivo_`
+1. `git add .` or `git add _nombre_del_archivo_`
 
-`git commit -m "mensaje descriptivo del commit"`
+2. `git commit -m "mensaje descriptivo del commit"`
 
 ### 6. Subir los cambios al repositorio remoto.
 
-`git push`
+* `git push`
 
 Si no existe la rama en el repositorio remoto, se debe correr el siguiente comando:
 
-`git push --set-upstream origin feature/nombre_de_la_funcionalidad`
+* `git push --set-upstream origin feature/nombre_de_la_funcionalidad`
 
 ### 7. Crear un pull request.
 
